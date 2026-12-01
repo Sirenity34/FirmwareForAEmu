@@ -18,7 +18,7 @@
 
 Samsung SM-J105H Factory Binary firmware based on Android 5.1.1.
 
-This firmware was used during testing to evaluate its functionality in AEmulator Plus. It may also be useful for users who need to restore their device's original IMEI.
+This firmware was tested to evaluate its functionality in AEmulator Plus. It may also be useful for users who need to restore their device's original IMEI.
 
 **This firmware is intended for testing and recovery purposes only. It is not recommended for everyday use.**
 
@@ -31,8 +31,14 @@ This firmware was used during testing to evaluate its functionality in AEmulator
 | Android Version | 5.1.1 |
 | Emulator | AEmulator Plus |
 | Emulator Version | 0.0.0.3.18 |
-| Recommended RAM | 768 MB |
-| Recommended Storage | 8 GB |
+
+## Recommended Configuration
+
+| Component | Recommended Value |
+|:---|:---|
+| Emulated SoC | Spreadtrum SC7727SE |
+| RAM | 768 MB |
+| Storage | 8 GB |
 
 ## Compatibility & Known Issues
 
@@ -75,9 +81,7 @@ The firmware boots successfully, but several features have limitations.
 
 ## Important Notice
 
-This firmware is not suitable for daily use. Some features may be unavailable or unstable, and Wi-Fi and telephony functionality are limited.
-
-The recommended configuration is 768 MB of RAM and 8 GB of internal storage.
+This firmware is not suitable for daily use. Some features may be unavailable or unstable. Wi-Fi and telephony functionality are limited, and SMS messages cannot be delivered.
 
 ## Download
 
