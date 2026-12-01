@@ -1,112 +1,162 @@
 # FirmwareForAEmu
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Android-Firmware-9B72CF?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-Firmware-9B72CF?style=for-the-badge\&logo=android\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Emulator-AEmulator%20Plus-4285F4?style=for-the-badge](https://img.shields.io/badge/Emulator-AEmulator%20Plus-4285F4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Device-SM--S731B-555555?style=for-the-badge&logo=samsung](https://img.shields.io/badge/Device-SM--S731B-555555?style=for-the-badge\&logo=samsung)" /> \</p>
+<div align="center">
 
-\<p align="center">   \<b>A collection of Android firmware compatible with AEmulator Plus.\</b>   \<br>   Tested firmware builds, compatibility reports and useful resources in one place. \</p>
+  <img src="https://img.shields.io/badge/Android-Firmware-9B72CF?style=for-the-badge&logo=android&logoColor=white" alt="Android Firmware">
+  <img src="https://img.shields.io/badge/Emulator-AEmulator%20Plus-4285F4?style=for-the-badge" alt="AEmulator Plus">
+  <img src="https://img.shields.io/badge/Device-SM--S731B-555555?style=for-the-badge&logo=samsung" alt="SM-S731B">
+
+  <br><br>
+
+  **An Android firmware compatibility database for AEmulator Plus.**
+
+  A collection of firmware builds, compatibility tests and documented results.
+
+  <br>
+
+  ![GitHub repo size](https://img.shields.io/github/repo-size/Sirenity34/FirmwareForAEmu?style=flat-square)
+  ![GitHub last commit](https://img.shields.io/github/last-commit/Sirenity34/FirmwareForAEmu?style=flat-square)
+  ![GitHub commits](https://img.shields.io/github/commit-activity/m/Sirenity34/FirmwareForAEmu?style=flat-square)
+  ![GitHub issues](https://img.shields.io/github/issues/Sirenity34/FirmwareForAEmu?style=flat-square)
+  ![GitHub stars](https://img.shields.io/github/stars/Sirenity34/FirmwareForAEmu?style=flat-square)
+  ![GitHub forks](https://img.shields.io/github/forks/Sirenity34/FirmwareForAEmu?style=flat-square)
+
+</div>
 
 ---
 
-## About
+## About the Project
 
-**FirmwareForAEmu** is a community-oriented collection of Android firmware builds that have been tested for compatibility with **AEmulator Plus**.
+**FirmwareForAEmu** is a firmware compatibility database maintained by [Sirenity34](https://github.com/Sirenity34).
 
-The repository focuses on collecting firmware that can successfully boot or run in the AEmulator Plus environment using the **SM-S731B** device configuration.
+The project aims to collect Android firmware builds that have been tested and found capable of running in **AEmulator Plus**.
 
-Instead of searching through countless firmware releases and trying them individually, this repository provides a centralized place to discover potentially compatible builds and check their testing status.
+All compatibility tests are performed using the following device configuration:
 
-## Device Configuration
+**Samsung SM-S731B**
 
-| Parameter        | Value                                        |
-| ---------------- | -------------------------------------------- |
-| Emulator         | AEmulator Plus                               |
-| Device profile   | Samsung SM-S731B                             |
-| Operating system | Android                                      |
-| Purpose          | Firmware compatibility                       |
-| Maintainer       | [@Sirenity34](https://github.com/Sirenity34) |
+The repository brings together firmware from different manufacturers, Android versions and development projects, making it easier to find builds that may work in AEmulator Plus.
 
-## Firmware Collection
+The goal is simple: test, document and share firmware compatibility results.
 
-The repository may include:
+## Testing Environment
 
-- Samsung One UI firmware
-- AOSP-based firmware
-- Custom ROMs
-- GSI images
-- Android development builds
-- Other experimental Android firmware
+| Component | Configuration |
+|:--|:--|
+| Emulator | AEmulator Plus |
+| Device profile | Samsung SM-S731B |
+| Operating system | Android |
+| Testing type | Firmware compatibility |
+| Project maintainer | [@Sirenity34](https://github.com/Sirenity34) |
 
-Only builds with documented testing results should be marked as tested.
+## Firmware Database
 
-## Compatibility Status
+The repository is intended to contain the following firmware categories:
 
-Each firmware can have one of the following statuses:
+| Category | Description |
+|:--|:--|
+| Samsung One UI | Official and modified Samsung firmware |
+| AOSP | Android Open Source Project builds |
+| Custom ROMs | Community-developed Android distributions |
+| GSI | Generic System Images |
+| Experimental | Unofficial, development and experimental builds |
+| Other | Additional Android firmware projects |
 
-| Status               | Meaning                                          |
-| -------------------- | ------------------------------------------------ |
-| 🟢 Working           | Successfully boots and runs                      |
-| 🟡 Partially working | Boots, but some features are broken              |
-| 🔵 Bootable          | Reaches the boot process; further testing needed |
-| 🔴 Not working       | Failed to boot or initialize                     |
-| ⚪ Untested           | Not yet tested                                   |
+## Compatibility Overview
+
+Every firmware entry should include its own compatibility result.
+
+| Status | Description |
+|:--:|:--|
+| 🟢 **Working** | Firmware successfully boots and operates |
+| 🟡 **Partial** | Firmware boots, but certain features do not work |
+| 🔵 **Bootable** | Firmware reaches the boot stage; functionality is not fully verified |
+| 🔴 **Failed** | Firmware cannot boot or initialize |
+| ⚪ **Untested** | Compatibility has not yet been checked |
+
+## Tested Firmware
+
+This is the main section of the repository. Firmware entries will be added as testing progresses.
+
+| Firmware | Android | Device Profile | Compatibility |
+|:--|:--:|:--:|:--:|
+| No entries yet | — | SM-S731B | ⚪ Untested |
+
+*The table will be updated as new firmware builds are tested.*
 
 ## Repository Structure
 
 ```text
 FirmwareForAEmu/
+│
 ├── Samsung/
 │   └── OneUI/
+│
 ├── AOSP/
+│
 ├── Custom-ROMs/
+│
 ├── GSI/
+│
 ├── Experimental/
+│
 ├── Reports/
+│
+├── Screenshots/
+│
 └── README.md
 ```
 
-The structure may evolve as the collection grows.
+## Testing Reports
 
-## Compatibility Information
-
-**Important:** Compatibility is not guaranteed across all firmware versions.
-
-A firmware build working with the SM-S731B configuration in AEmulator Plus does not necessarily mean it will work on a physical Samsung device or another emulator configuration.
-
-Every reported result refers specifically to the tested environment.
-
-## Contributing
-
-Contributions are welcome!
-
-If you have tested firmware that works with AEmulator Plus, you can contribute by submitting:
+Testing reports may contain:
 
 - Firmware name and version.
 - Android version.
-- Download/source link.
-- Test results.
-- Compatibility status.
-- Screenshots or additional information.
+- Original firmware source.
+- Boot and initialization results.
+- System functionality observations.
+- Known bugs and limitations.
+- Screenshots and additional evidence.
 
-Please provide accurate testing information. Untested firmware should not be presented as confirmed working.
+## Contributing
+
+Have a firmware build that works in AEmulator Plus?
+
+Contributions are welcome!
+
+You can submit a Pull Request containing:
+
+1. Firmware name and version.
+2. Android version.
+3. Firmware download or original source.
+4. Testing results.
+5. Compatibility status.
+6. Screenshots, if available.
+
+Please do not mark untested firmware as compatible.
 
 ## Disclaimer
 
-This repository is an independent firmware compatibility archive.
-
-- Not affiliated with Samsung or the developers of AEmulator Plus.
-- All firmware belongs to its respective developers and copyright holders.
-- Original firmware sources should be credited.
-- Firmware files are provided for research, testing and educational purposes.
-
----
+- This is an independent community-oriented project.
+- Not affiliated with Samsung or AEmulator Plus developers.
+- All firmware remains the property of its respective developers and copyright holders.
+- Original sources and developers should be credited.
+- Compatibility results apply specifically to the documented emulator configuration.
+- Successful emulation does not guarantee compatibility with physical devices.
 
 ## Author
 
-**Sirenity34**
+<div align="center">
 
-GitHub: [@Sirenity34](https://github.com/Sirenity34)
+  **Sirenity34**
 
-\<p align="center">
-&#x20; \<sub>Building a better reference for Android firmware compatibility.\</sub>
-&#x20; \<br>
-&#x20; \<sub>© 2026 Sirenity34\</sub>
-\</p>
+  [GitHub Profile](https://github.com/Sirenity34)
+
+  <br>
+
+  *Testing Android firmware, one build at a time.*
+
+  **© 2026 Sirenity34**
+
+</div>
