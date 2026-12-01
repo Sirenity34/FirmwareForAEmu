@@ -44,13 +44,15 @@ The firmware boots successfully, but several features have limitations.
 | Wi-Fi | 🟡 | Turns off automatically on first startup |
 | Wi-Fi notification | 🟡 | Connection notification remains visible after reconnecting |
 | Sound | 🔴 | No sound output |
-| Call simulation | 🟢 | Works, but the phone number is unknown |
+| Call simulation | 🟡 | Call simulation works, but the phone number is unknown. Telephony emulation is limited to calls |
+| SMS | 🔴 | SMS messages are not delivered, although the emulator reports that they were successfully sent |
 | Applications | 🟡 | Some applications may malfunction or crash |
 
 ### Additional Notes
 
 - Application crashes observed during testing do not appear to affect overall system operation.
 - Wi-Fi can be enabled again manually after the initial startup, but the connection notification does not disappear.
+- Telephony emulation is limited to calls. SMS functionality is not working, despite the emulator reporting successful message delivery.
 
 ## Screenshots
 
@@ -73,7 +75,7 @@ The firmware boots successfully, but several features have limitations.
 
 ## Important Notice
 
-This firmware is not suitable for daily use. Some features may be unavailable or unstable, and Wi-Fi functionality is limited.
+This firmware is not suitable for daily use. Some features may be unavailable or unstable, and Wi-Fi and telephony functionality are limited.
 
 The recommended configuration is 768 MB of RAM and 8 GB of internal storage.
 
