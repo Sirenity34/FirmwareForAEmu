@@ -1,162 +1,146 @@
+ <div align="center">
+
 # FirmwareForAEmu
 
-<div align="center">
+**Android Firmware Collection for AEmulator Plus**
 
-  <img src="https://img.shields.io/badge/Android-Firmware-9B72CF?style=for-the-badge&logo=android&logoColor=white" alt="Android Firmware">
-  <img src="https://img.shields.io/badge/Emulator-AEmulator%20Plus-4285F4?style=for-the-badge" alt="AEmulator Plus">
-  <img src="https://img.shields.io/badge/Device-SM--S731B-555555?style=for-the-badge&logo=samsung" alt="SM-S731B">
+A curated collection of Android firmware builds tested for compatibility with AEmulator Plus.
 
-  <br><br>
+<p>
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Target-AEmulator%20Plus-8A2BE2?style=for-the-badge" alt="AEmulator Plus">
+  <img src="https://img.shields.io/badge/Status-Active-2EA44F?style=for-the-badge" alt="Active">
+  <img src="https://img.shields.io/github/license/Sirenity34/FirmwareForAEmu?style=for-the-badge" alt="License">
+</p>
 
-  **An Android firmware compatibility database for AEmulator Plus.**
-
-  A collection of firmware builds, compatibility tests and documented results.
-
-  <br>
-
-  ![GitHub repo size](https://img.shields.io/github/repo-size/Sirenity34/FirmwareForAEmu?style=flat-square)
-  ![GitHub last commit](https://img.shields.io/github/last-commit/Sirenity34/FirmwareForAEmu?style=flat-square)
-  ![GitHub commits](https://img.shields.io/github/commit-activity/m/Sirenity34/FirmwareForAEmu?style=flat-square)
-  ![GitHub issues](https://img.shields.io/github/issues/Sirenity34/FirmwareForAEmu?style=flat-square)
-  ![GitHub stars](https://img.shields.io/github/stars/Sirenity34/FirmwareForAEmu?style=flat-square)
-  ![GitHub forks](https://img.shields.io/github/forks/Sirenity34/FirmwareForAEmu?style=flat-square)
+<p>
+  <a href="#firmware-collection">Collection</a> •
+  <a href="#repository-structure">Structure</a> •
+  <a href="#compatibility-status">Compatibility</a> •
+  <a href="#adding-firmware">Contributing</a>
+</p>
 
 </div>
 
 ---
 
-## About the Project
+## <img src="https://img.shields.io/badge/-01-8A2BE2?style=flat-square" alt="01"> About
 
-**FirmwareForAEmu** is a firmware compatibility database maintained by [Sirenity34](https://github.com/Sirenity34).
+**FirmwareForAEmu** is a collection of Android firmware builds that have been tested and found capable of booting or running in **AEmulator Plus**.
 
-The project aims to collect Android firmware builds that have been tested and found capable of running in **AEmulator Plus**.
+The repository organizes firmware by manufacturer, device model, and firmware type. Each entry contains its own firmware archive, documentation, compatibility information, and screenshots.
 
-All compatibility tests are performed using the following device configuration:
+The goal is to maintain an organized reference for discovering Android firmware builds that can run in AEmulator Plus.
 
-**Samsung SM-S731B**
+## <img src="https://img.shields.io/badge/-02-8A2BE2?style=flat-square" alt="02"> Firmware Collection
 
-The repository brings together firmware from different manufacturers, Android versions and development projects, making it easier to find builds that may work in AEmulator Plus.
+Firmware is organized into manufacturer-specific directories.
 
-The goal is simple: test, document and share firmware compatibility results.
+| Manufacturer | Directory | Description |
+|:---|:---:|:---|
+| Samsung | [`Samsung/`](Samsung/) | Samsung Android firmware |
+| Xiaomi | [`Xiaomi/`](Xiaomi/) | Xiaomi and Redmi firmware |
+| Google | [`Google/`](Google/) | Google Pixel and Android firmware |
+| Other | [`Other/`](Other/) | Other manufacturers and devices |
 
-## Testing Environment
+*The collection will expand as additional firmware builds are documented.*
 
-| Component | Configuration |
-|:--|:--|
-| Emulator | AEmulator Plus |
-| Device profile | Samsung SM-S731B |
-| Operating system | Android |
-| Testing type | Firmware compatibility |
-| Project maintainer | [@Sirenity34](https://github.com/Sirenity34) |
+## <img src="https://img.shields.io/badge/-03-8A2BE2?style=flat-square" alt="03"> Repository Structure
 
-## Firmware Database
-
-The repository is intended to contain the following firmware categories:
-
-| Category | Description |
-|:--|:--|
-| Samsung One UI | Official and modified Samsung firmware |
-| AOSP | Android Open Source Project builds |
-| Custom ROMs | Community-developed Android distributions |
-| GSI | Generic System Images |
-| Experimental | Unofficial, development and experimental builds |
-| Other | Additional Android firmware projects |
-
-## Compatibility Overview
-
-Every firmware entry should include its own compatibility result.
-
-| Status | Description |
-|:--:|:--|
-| 🟢 **Working** | Firmware successfully boots and operates |
-| 🟡 **Partial** | Firmware boots, but certain features do not work |
-| 🔵 **Bootable** | Firmware reaches the boot stage; functionality is not fully verified |
-| 🔴 **Failed** | Firmware cannot boot or initialize |
-| ⚪ **Untested** | Compatibility has not yet been checked |
-
-## Tested Firmware
-
-This is the main section of the repository. Firmware entries will be added as testing progresses.
-
-| Firmware | Android | Device Profile | Compatibility |
-|:--|:--:|:--:|:--:|
-| No entries yet | — | SM-S731B | ⚪ Untested |
-
-*The table will be updated as new firmware builds are tested.*
-
-## Repository Structure
+Each firmware build has its own directory.
 
 ```text
 FirmwareForAEmu/
 │
+├── README.md
+│
 ├── Samsung/
-│   └── OneUI/
+│   └── SM-J105H/
+│       └── Factory-Binary/
+│           ├── firmware.zip
+│           ├── README.md
+│           ├── boot.png
+│           ├── setup.png
+│           └── system.png
 │
-├── AOSP/
+├── Xiaomi/
+│   └── ...
 │
-├── Custom-ROMs/
+├── Google/
+│   └── ...
 │
-├── GSI/
-│
-├── Experimental/
-│
-├── Reports/
-│
-├── Screenshots/
-│
-└── README.md
+└── Other/
+    └── ...
 ```
 
-## Testing Reports
+### Directory hierarchy
 
-Testing reports may contain:
+| Level | Contents |
+|:---|:---|
+| Manufacturer | Manufacturer name |
+| Device model | Exact device model identifier |
+| Firmware | Firmware name, version, or build type |
+| `firmware.zip` | Firmware archive |
+| `README.md` | Firmware documentation |
+| `*.png`, `*.jpg` | Screenshots and supplementary images |
 
-- Firmware name and version.
-- Android version.
-- Original firmware source.
-- Boot and initialization results.
-- System functionality observations.
-- Known bugs and limitations.
-- Screenshots and additional evidence.
+## <img src="https://img.shields.io/badge/-04-8A2BE2?style=flat-square" alt="04"> Compatibility Status
 
-## Contributing
+Every firmware entry includes a compatibility status based on observed behavior in AEmulator Plus.
 
-Have a firmware build that works in AEmulator Plus?
+| Status | Meaning |
+|:---:|:---|
+| <img src="https://img.shields.io/badge/Working-2EA44F?style=flat-square" alt="Working"> | Successfully boots and operates |
+| <img src="https://img.shields.io/badge/Partial-D4A72C?style=flat-square" alt="Partial"> | Boots, but has functional limitations |
+| <img src="https://img.shields.io/badge/Not%20Working-CB2431?style=flat-square" alt="Not Working"> | Fails to boot or has critical issues |
+| <img src="https://img.shields.io/badge/Not%20Verified-8B949E?style=flat-square" alt="Not Verified"> | Compatibility has not been confirmed |
 
-Contributions are welcome!
+## <img src="https://img.shields.io/badge/-05-8A2BE2?style=flat-square" alt="05"> Firmware Documentation
 
-You can submit a Pull Request containing:
+Each firmware directory contains a dedicated `README.md`.
 
-1. Firmware name and version.
-2. Android version.
-3. Firmware download or original source.
-4. Testing results.
-5. Compatibility status.
-6. Screenshots, if available.
+Recommended information:
 
-Please do not mark untested firmware as compatible.
+- Manufacturer and device model
+- Firmware name and type
+- Android version
+- Build number and release information
+- Original firmware source, if available
+- AEmulator Plus compatibility status
+- Observed behavior and known issues
+- Screenshots
 
-## Disclaimer
+Screenshots should be stored directly alongside the firmware documentation and referenced using relative paths.
 
-- This is an independent community-oriented project.
-- Not affiliated with Samsung or AEmulator Plus developers.
-- All firmware remains the property of its respective developers and copyright holders.
-- Original sources and developers should be credited.
-- Compatibility results apply specifically to the documented emulator configuration.
-- Successful emulation does not guarantee compatibility with physical devices.
+## <img src="https://img.shields.io/badge/-06-8A2BE2?style=flat-square" alt="06"> Adding Firmware
 
-## Author
+When adding a new firmware build, follow the repository structure:
+
+1. Create a manufacturer directory if necessary.
+2. Create a directory for the exact device model.
+3. Create a directory for the firmware build.
+4. Add the firmware archive.
+5. Create a `README.md` with detailed firmware information.
+6. Include screenshots and document the compatibility results.
+
+Keep each firmware entry self-contained and preserve original filenames whenever possible.
+
+## <img src="https://img.shields.io/badge/-07-8A2BE2?style=flat-square" alt="07"> Disclaimer
+
+This repository is intended for educational, research, and compatibility documentation purposes.
+
+- Firmware compatibility may vary depending on the AEmulator Plus configuration.
+- Firmware files may contain bugs or limitations.
+- Always verify the firmware model and source before using it.
+- The repository is not affiliated with Samsung, Xiaomi, Google, or the developers of AEmulator Plus.
+- All trademarks and firmware remain the property of their respective owners.
+
+---
 
 <div align="center">
 
-  **Sirenity34**
+**Maintained by [Sirenity34](https://github.com/Sirenity34)**
 
-  [GitHub Profile](https://github.com/Sirenity34)
-
-  <br>
-
-  *Testing Android firmware, one build at a time.*
-
-  **© 2026 Sirenity34**
+<sub>FirmwareForAEmu — Android firmware research and compatibility archive.</sub>
 
 </div>
