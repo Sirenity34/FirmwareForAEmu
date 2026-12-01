@@ -56,7 +56,7 @@ FirmwareForAEmu/
 │
 ├── Samsung/
 │   └── SM-J105H/
-│       └── Factory-Binary/
+│       └── Factory Binary/
 │           ├── firmware.zip
 │           ├── README.md
 │           ├── boot.png
