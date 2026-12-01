@@ -87,10 +87,6 @@ The firmware archive is available on GitHub Releases.
   <img src="https://img.shields.io/badge/Download-Firmware%20Archive-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Download Firmware">
 </a>
 
-<br>
-
-[Samsung SM-J105H — Factory Binary (Android 5.1.1)](https://github.com/Sirenity34/FirmwareForAEmu/releases/tag/sm-j105h-factory-binary-5.1.1)
-
 </div>
 
 ## Credits
